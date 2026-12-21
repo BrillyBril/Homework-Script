@@ -1,12 +1,5 @@
-📚 Homework Grading Script
+# Homework Script
 
-Welcome to the Homework Grading Script repository!
+Asks for two homework grades (out of 10) plus a midterm and final (out of 100), then works out a class grade. Homework is meant to count for 30% and exams for 70%.
 
-📝 Project Overview:
-This simple Python script is designed for grading homework, midterm, and final grades. It streamlines the grading process, making it efficient and hassle-free.
-
-🚀 Incorporated Language:
-
-- Python
-
-Feel free to explore the straightforward code and utilize the script for your grading needs. If you have any questions or improvements, don't hesitate to reach out.
+It prints everything and saves the name and letter grade to `info.txt`. Run it with `python main.py`.
